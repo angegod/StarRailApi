@@ -90,6 +90,8 @@ const characters:characterItem[] = [
     { charID: 1511, name: "星神★阿哈", eng_name: "Aeon ★ Aha" },
     { charID: 1512, name: "知更鳥・晴歌", eng_name: "Robin • Summeretto"},
     { charID: 1513, name: "砂金・戲浪", eng_name: "Aventurine • Waveflair"},
+    { charID: 1514, name: "艾蓮", eng_name: "Ellen"},
+    { charID: 1515, name: "耀嘉音", eng_name: "Astra Yao"},
     { charID: 8001, name: "開拓者(男)(毀滅)", eng_name: "Trailblazer (Destruction)" },
     { charID: 8002, name: "開拓者(女)(毀滅)", eng_name: "Trailblazer (Destruction)" },
     { charID: 8003, name: "開拓者(男)(存護)", eng_name: "Trailblazer (Preservation)" },
