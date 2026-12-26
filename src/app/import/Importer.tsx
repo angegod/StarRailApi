@@ -383,8 +383,6 @@ function Importer(){
                 let oldHistory=JSON.parse(JSON.stringify(historyData));
                 oldHistory[index]=newHistorydata;
                 localStorage.setItem(LocalStorageLocation,JSON.stringify(oldHistory));
-            }else{
-                updateStatus('該腳色似乎已經不存在於展示櫃上，請稍後再試一次!');
             }
       
         }).catch((error)=>{
